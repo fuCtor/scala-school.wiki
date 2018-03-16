@@ -31,3 +31,27 @@
 * ???
 * ???
 * ???
+
+### [Telegram-бот для напоминаний](https://github.com/fuCtor/scala-school/wiki/telegram-)
+
+Участники:
+
+* ???
+* ???
+* ???
+
+### [Сервис нотификаций с Телеграм-ботом](https://github.com/fuCtor/scala-school/wiki/Сервис-нотификаций-с-Telegram-ботом)
+
+Участники:
+
+* ???
+* ???
+* ???
+
+### [Калькулятор / трекер калорий](https://github.com/fuCtor/scala-school/wiki/Калькулятор-(трекер)-калорий)
+
+Участники:
+
+* ???
+* ???
+* ???
