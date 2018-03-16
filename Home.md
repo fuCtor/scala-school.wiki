@@ -32,14 +32,6 @@
 * ???
 * ???
 
-### [Telegram-бот для напоминаний](https://github.com/fuCtor/scala-school/wiki/telegram-)
-
-Участники:
-
-* ???
-* ???
-* ???
-
 ### [Сервис нотификаций с Телеграм-ботом](https://github.com/fuCtor/scala-school/wiki/Сервис-нотификаций-с-Telegram-ботом)
 
 Участники:
