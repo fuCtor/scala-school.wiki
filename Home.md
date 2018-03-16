@@ -1,1 +1,25 @@
-Welcome to the scala-school wiki!
+# Проекты курса
+
+### [Менеджер персональных данных](https://github.com/fuCtor/scala-school/wiki/Менеджер-персональных-данных)
+
+Участики:
+
+* ???
+* ???
+* ???
+
+### [Мониторинг статистики статуса в twitter](https://github.com/fuCtor/scala-school/wiki/Мониторинг-статистики-статуса-в-twitter)
+
+Участики:
+
+* ???
+* ???
+* ???
+
+### [Система контроля доступа](https://github.com/fuCtor/scala-school/wiki/Система-контроля-доступа)
+
+Участики:
+
+* ???
+* ???
+* ???
