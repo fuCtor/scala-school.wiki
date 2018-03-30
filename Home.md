@@ -85,9 +85,8 @@
 
 Участники:
 
-* ???
-* ???
-* ???
+* Александров Роман @romech
+* Кудрявцев Андрей @Tmac1Attack
 
 ### [Бот мониторинга портфеля акций](https://docs.google.com/document/d/1RECb2Ve13qoUiWcUabkmOd9xdxjyDH8AeLMrMwE9L0w/edit)
 
