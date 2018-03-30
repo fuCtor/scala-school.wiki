@@ -93,6 +93,8 @@
 
 ### [Бот мониторинга портфеля акций](https://docs.google.com/document/d/1RECb2Ve13qoUiWcUabkmOd9xdxjyDH8AeLMrMwE9L0w/edit)
 
+Куратор: Илья Данилов
+
 Участники:
 
 * Кириллов Артем
